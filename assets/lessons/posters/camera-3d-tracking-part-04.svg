@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2b172d"/><stop offset=".55" stop-color="#0d090e"/><stop offset="1" stop-color="#3b0f3d"/></linearGradient>
+    <radialGradient id="orb" cx="22%" cy="12%" r="70%"><stop stop-color="#BF1BBF" stop-opacity=".5"/><stop offset="1" stop-color="#BF1BBF" stop-opacity="0"/></radialGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="18" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0v56" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/><rect width="1920" height="1080" fill="url(#orb)"/><rect width="1920" height="1080" fill="url(#grid)"/>
+  <rect x="85" y="70" width="1750" height="940" rx="46" fill="#0c090d" opacity=".76" stroke="#fff" stroke-opacity=".14"/>
+  <circle cx="960" cy="500" r="108" fill="#fff" opacity=".12"/><path d="M930 435 L930 565 L1042 500 Z" fill="#fff" opacity=".9"/>
+  <path d="M420 760 C600 500 742 820 930 590 S1230 390 1490 720" fill="none" stroke="#BF1BBF" stroke-width="14" stroke-linecap="round" filter="url(#g)" opacity=".9"/>
+  <text x="960" y="235" text-anchor="middle" fill="#fff" font-size="42" font-family="Arial" font-weight="900" opacity=".82">A74 SPEED RAMP COURSE</text>
+  <text x="960" y="835" text-anchor="middle" fill="#fff" font-size="72" font-family="Arial" font-weight="900">Camera 3D Tracking</text>
+  <text x="960" y="905" text-anchor="middle" fill="#BF1BBF" font-size="46" font-family="Arial" font-weight="900" filter="url(#g)">PART 04 / طريقة Mocha Pro الاحترافية</text>
+  <text x="960" y="965" text-anchor="middle" fill="#ffd4ff" font-size="28" font-family="Arial" font-weight="700" opacity=".72">ضع فيديو الدرس هنا: assets/lessons/camera-3d-tracking/part-04.mp4</text>
+</svg>
